@@ -1,0 +1,74 @@
+{
+  "shell-itch": {
+    "width": 800,
+    "height": 979,
+    "label": {
+      "x": 0.07625,
+      "y": 0.129724,
+      "w": 0.84625,
+      "h": 0.607763
+    }
+  },
+  "shell-crazygames": {
+    "width": 800,
+    "height": 979,
+    "label": {
+      "x": 0.07625,
+      "y": 0.129724,
+      "w": 0.8475,
+      "h": 0.607763
+    }
+  },
+  "shell-roblox": {
+    "width": 800,
+    "height": 979,
+    "label": {
+      "x": 0.07625,
+      "y": 0.129724,
+      "w": 0.8475,
+      "h": 0.608784
+    }
+  },
+  "shell-appstore": {
+    "width": 800,
+    "height": 979,
+    "label": {
+      "x": 0.07625,
+      "y": 0.128703,
+      "w": 0.8475,
+      "h": 0.608784
+    }
+  },
+  "shell-alchemist": {
+    "width": 800,
+    "height": 979,
+    "label": {
+      "x": 0.08,
+      "y": 0.129724,
+      "w": 0.84125,
+      "h": 0.606742
+    }
+  },
+  "shell-salad": {
+    "width": 800,
+    "height": 979,
+    "label": {
+      "x": 0.0775,
+      "y": 0.127681,
+      "w": 0.845,
+      "h": 0.609806
+    }
+  },
+  "pegboard-tile": {
+    "width": 1024,
+    "height": 1024,
+    "label": null,
+    "grid": {
+      "columns": 16,
+      "rows": 16
+    },
+    "files": [
+      "pegboard-tile.png"
+    ]
+  }
+}

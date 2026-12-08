@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parsa Yahooie · Games for every shelf</title>
+  <meta name="description" content="Parsa Yahooie leads a five-person game studio behind Creative Alchemist and Salad Games, shipping on itch.io, CrazyGames, Roblox and the App Store, and heading to Steam.">
+  <meta property="og:title" content="Parsa Yahooie · Games for every shelf">
+  <meta property="og:description" content="A five-person studio shipping on every storefront. Looking for publishers and investors.">
+  <meta property="og:image" content="assets/img/white-demon-title.webp">
+  <meta name="theme-color" content="#1e3fae">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+THESIS: The portfolio is a game-shop cartridge wall: every title hangs on one cobalt pegboard, sorted by the storefront it lives on, so a publisher reads the studio's range in one look. Refuses the dark key-art hero plus card grid every studio ships.
+OWN-WORLD: Cobalt perforated pegboard ground (hole pitch = layout module). Rendered moulded cartridge shells (assets/img/shells) coloured per storefront (itch coral, CrazyGames violet, Roblox graphite, App Store teal, Steam bone), white printed labels, chrome shelf rails with ticket strips, die-cut header cards on peg hooks, price tags, a till receipt. Saffron is reserved for the one cartridge pulled out. Archivo Expanded Black for packaging lettering; Lalezar + Vazirmatn in Persian.
+STORY: Visitor learns who Parsa is, sees the studio already ships across every storefront and business model, meets the four big projects and their asks (Steam, investors, publishers), and emails or messages him.
+FIRST VIEWPORT: Pegboard full-bleed. Left: a white header card hanging on a peg hook with avatar sticker, PARSA YAHOOIE in expanded black caps, one-line pitch, Email me (primary) and Browse the wall. Right: two large house-label cartridges (Creative Alchemist, Salad Games) hanging. The first shelf rail peeks at the bottom edge.
+FORM: The Cartridge Wall, position 4 of 7 on the grounded list. Seed key c712272e. Signature interaction: pulling a cartridge out of the shelf plays its video in a popup, with the back of its box underneath.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->
+<a class="skip" href="#wall" data-i18n="skip">Skip to the games</a>
+
+<header class="fascia">
+  <div class="fascia-inner">
+    <a class="fascia-brand" href="#top" aria-label="Parsa Yahooie, back to top">
+      <svg class="fascia-mark" viewBox="0 0 24 28" aria-hidden="true"><path d="M3 4h2V1h14v3h2v23H3z" fill="currentColor"/><rect x="6" y="6" width="12" height="10" rx="1" fill="#1e3fae"/><path d="M6 21h12M6 24h12" stroke="#1e3fae" stroke-width="1.5"/></svg>
+      <span data-i18n="name">Parsa Yahooie</span>
+    </a>
+    <nav class="fascia-nav" aria-label="Sections">
+      <a href="#wall" data-i18n="nav.wall">The wall</a>
+      <a href="#boxes" data-i18n="nav.boxes">Big boxes</a>
+      <a href="#studio" data-i18n="nav.studio">Studio</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <button class="lang" type="button" data-lang-toggle aria-label="نمایش به فارسی" lang="fa">فارسی</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="hero-inner">
+      <div class="hanger">
+        <svg class="hook" viewBox="0 0 40 70" aria-hidden="true"><defs><linearGradient id="chrome" gradientUnits="userSpaceOnUse" x1="17" y1="0" x2="23" y2="0"><stop offset="0" stop-color="#8e96a8"/><stop offset=".45" stop-color="#f4f6fa"/><stop offset="1" stop-color="#7a8294"/></linearGradient></defs><circle cx="20" cy="8" r="6" fill="#0e216a"/><path d="M20 8v54" stroke="url(#chrome)" stroke-width="5" stroke-linecap="round"/></svg>
+        <article class="header-card">
+          <img class="avatar" src="assets/img/parsa-avatar.webp" width="800" height="800" alt="Illustrated portrait of Parsa Yahooie">
+          <div class="header-copy">
+            <h1 id="hero-name" class="display" data-i18n="name">Parsa Yahooie</h1>
+            <p class="role" data-i18n="role">Game studio lead · Creative Alchemist &amp; Salad Games</p>
+            <p class="pitch" data-i18n="pitch">Five of us make games for every shelf: browser, Roblox, mobile, and next, Steam. I'm looking for publishers and investors who want to build with us.</p>
+            <div class="actions">
+              <a class="btn btn-ink" href="mailto:parsa1997.ya@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                <span data-i18n="cta.email">Email me</span>
+              </a>
+              <a class="btn btn-line" href="#wall">
+                <span data-i18n="cta.wall">Browse the wall</span>
+                <svg class="flip-rtl-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <ul class="house" aria-label="Studio labels" data-i18n-attr="aria-label:house.label">
+        <li>
+          <a class="house-cart" href="https://creativealchemist.xyz" style="--tilt:-4deg">
+            <span class="cart" style="--shell:#15161a; --shell-img:url('assets/img/shells/shell-alchemist.webp')">
+              <span class="cart-label"><img src="assets/img/creative-alchemist-logo.webp" width="900" height="900" alt=""><span class="cart-title">Creative Alchemist</span></span>
+            </span>
+            <span class="cart-url">creativealchemist.xyz</span>
+          </a>
+        </li>
+        <li>
+          <a class="house-cart" href="https://salad-games.com" style="--tilt:3deg">
+            <span class="cart" style="--shell:#2f8f3e; --shell-img:url('assets/img/shells/shell-salad.webp')">
+              <span class="cart-label"><img src="assets/img/salad-games-mascot.webp" width="600" height="600" alt=""><span class="cart-title">Salad Games</span></span>
+            </span>
+            <span class="cart-url">salad-games.com</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="wall" class="wall" aria-labelledby="wall-title">
+    <div class="section-head">
+      <h2 id="wall-title" class="display" data-i18n="wall.title">The wall</h2>
+      <p data-i18n="wall.intro">Every game we've put on a storefront, hung where it lives. Pull one out to watch it play and read the back of the box.</p>
+    </div>
+    <div class="shelves" data-shelves></div>
+  </section>
+
+  <section id="boxes" class="boxes" aria-labelledby="boxes-title">
+    <div class="section-head">
+      <h2 id="boxes-title" class="display" data-i18n="boxes.title">Big boxes</h2>
+      <p data-i18n="boxes.intro">The bigger projects. Two are headed for Steam, two were built to teach.</p>
+    </div>
+
+    <article class="bigbox" style="--shell:#e9e4d8; --spine-ink:#5a1d14">
+      <div class="box-art">
+        <div class="box-front">
+          <span class="spine" aria-hidden="true">The White Demon</span>
+          <img src="assets/img/white-demon-title.webp" width="1600" height="864" alt="Title screen of The White Demon: a storyteller in a red robe points at a painted map before seated listeners" loading="lazy">
+        </div>
+        <img class="box-back" src="assets/img/white-demon-rts.webp" width="1600" height="864" alt="Gameplay: units gather around a striped command tent on an illuminated map" loading="lazy">
+      </div>
+      <div class="box-copy">
+        <p class="box-series" lang="en">Shahnameh: Blood of Siavash</p>
+        <h3 class="box-title" lang="en">The White Demon</h3>
+        <p class="box-meta" data-i18n="wd.meta">Story-mode RTS · Work in progress</p>
+        <p data-i18n="wd.blurb">A story-driven strategy game of fire and darkness, told by a Naqqal before his painted canvas. Our work-in-progress masterpiece from the Book of Kings.</p>
+        <p class="ask-tag" data-i18n="wd.ask">Looking for investors</p>
+      </div>
+    </article>
+
+    <article class="bigbox bigbox--flip" style="--shell:#e9e4d8; --spine-ink:#0b3d47">
+      <div class="box-art">
+        <div class="box-front">
+          <span class="spine" aria-hidden="true">Protect The Lab</span>
+          <img src="assets/img/protect-the-lab.webp" width="1600" height="900" alt="Title screen of Protect The Lab: a glowing research base on a cliff ledge over a dark abyss" loading="lazy">
+        </div>
+      </div>
+      <div class="box-copy">
+        <h3 class="box-title" lang="en">Protect The Lab</h3>
+        <p class="box-meta" data-i18n="ptl.meta">Story-mode survival · Premium</p>
+        <p data-i18n="ptl.blurb">One Commander. One room on a ledge. Something in the dark that will not stop calling.</p>
+        <p class="ask-tag" data-i18n="ptl.ask">Finished, waiting to publish on Steam</p>
+      </div>
+    </article>
+
+    <article class="bigbox" style="--shell:#3fae5a; --spine-ink:#0f3d1a">
+      <div class="box-art">
+        <div class="box-front">
+          <span class="spine" aria-hidden="true">School but lovely</span>
+          <img src="assets/img/metaverse-hall.webp" width="1600" height="864" alt="A 3D great hall with arched doors to the physics lab, math studio and chemistry lab, with student avatars" loading="lazy">
+        </div>
+        <img class="box-back" src="assets/img/metaverse-physics.webp" width="1600" height="863" alt="An interactive physics lesson with a cart on a track and velocity and position graphs" loading="lazy">
+      </div>
+      <div class="box-copy">
+        <h3 class="box-title" data-i18n="sbl.title">School but lovely</h3>
+        <p class="box-meta" data-i18n="sbl.meta">Metaverse prototype · Education</p>
+        <p data-i18n="sbl.blurb">A metaverse prototype for Iranian students, a Hogwarts of science. Walk the great hall into the physics lab, math studio or chemistry lab and learn by playing with the experiments.</p>
+        <p class="ask-tag" data-i18n="sbl.ask">Prototype</p>
+      </div>
+    </article>
+
+    <article class="bigbox bigbox--flip" style="--shell:#c8372d; --spine-ink:#fff">
+      <div class="box-art">
+        <div class="box-front">
+          <span class="spine" aria-hidden="true">Fiqh of business</span>
+          <img src="assets/img/fiqh-bazaar.webp" width="1280" height="720" alt="A bazaar money-changer's counter with brass scales, weights, contracts and ruling stamps, with Persian dialogue" loading="lazy">
+        </div>
+      </div>
+      <div class="box-copy">
+        <h3 class="box-title" data-i18n="fiqh.title">Fiqh of business</h3>
+        <p class="box-meta" data-i18n="fiqh.meta">Educational game · Free</p>
+        <p data-i18n="fiqh.blurb">A free game that teaches the fiqh of trade. Sit at a bazaar counter, weigh goods on the scales, check contracts against the ledger and stamp your ruling.</p>
+        <p class="ask-tag" data-i18n="fiqh.ask">Free to play</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="studio" class="studio" aria-labelledby="studio-title">
+    <div class="section-head">
+      <h2 id="studio-title" class="display" data-i18n="studio.title">The studio</h2>
+    </div>
+    <div class="studio-grid">
+      <div class="receipt" role="group" aria-labelledby="receipt-title">
+        <p class="receipt-shop" id="receipt-title" data-i18n="receipt.title">Studio inventory</p>
+        <p class="receipt-sub">Creative Alchemist · Salad Games</p>
+        <ul class="receipt-lines">
+          <li><span class="qty" data-i18n="r1.q">5</span><span class="item"><b data-i18n="r1.t">Game dev veterans</b><span data-i18n="r1.d">Different specialties. Still growing.</span></span></li>
+          <li><span class="qty" data-i18n="r2.q">2</span><span class="item"><b data-i18n="r2.t">Publishers</b><span data-i18n="r2.d">Experienced partners. Looking for more.</span></span></li>
+          <li><span class="qty" data-i18n="r3.q">14+</span><span class="item"><b data-i18n="r3.t">Titles in progress</b><span data-i18n="r3.d">Concepts, prototypes and MVPs waiting for more human work.</span></span></li>
+          <li><span class="qty" data-i18n="r4.q">12</span><span class="item"><b data-i18n="r4.t">Internal tools &amp; skills</b><span data-i18n="r4.d">We build anything with AI.</span></span></li>
+        </ul>
+        <p class="receipt-foot" data-i18n="receipt.foot">Thanks for browsing. Come say hello.</p>
+        <svg class="barcode" viewBox="0 0 120 24" aria-hidden="true" preserveAspectRatio="none"><path d="M2 0v24M6 0v24M8 0v24M13 0v24M17 0v24M19 0v24M24 0v24M29 0v24M31 0v24M35 0v24M40 0v24M42 0v24M46 0v24M51 0v24M53 0v24M58 0v24M60 0v24M64 0v24M69 0v24M71 0v24M76 0v24M80 0v24M82 0v24M87 0v24M91 0v24M93 0v24M98 0v24M102 0v24M104 0v24M109 0v24M113 0v24M117 0v24" stroke="#16181d" stroke-width="2"/></svg>
+      </div>
+
+      <div class="wanted">
+        <h3 class="wanted-title display" data-i18n="wanted.title">What I'm looking for</h3>
+        <ul class="tags">
+          <li class="tag" style="--shell:#e9e4d8; --tilt:-3deg">
+            <b data-i18n="w1.t">Steam</b>
+            <span data-i18n="w1.d">Help taking a run-up at Steam for our premium games.</span>
+          </li>
+          <li class="tag" style="--shell:#f25c54; --tilt:2deg">
+            <b data-i18n="w2.t">Investors</b>
+            <span data-i18n="w2.d">For The White Demon, our Shahnameh story-mode RTS.</span>
+          </li>
+          <li class="tag" style="--shell:#7b5cff; --tilt:-1.5deg">
+            <b data-i18n="w3.t">Publishers</b>
+            <span data-i18n="w3.d">We work with two experienced publishers. We'd like more :)</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="hanger hanger--wide">
+      <svg class="hook" viewBox="0 0 40 70" aria-hidden="true"><circle cx="20" cy="8" r="6" fill="#0e216a"/><path d="M20 8v54" stroke="url(#chrome)" stroke-width="5" stroke-linecap="round"/></svg>
+      <article class="header-card contact-card">
+        <h2 id="contact-title" class="display" data-i18n="contact.title">Let's talk</h2>
+        <p class="pitch" data-i18n="contact.lead">Publishing, investment, a Steam partnership, or just a good idea. Write to me.</p>
+        <a class="contact-email" href="mailto:parsa1997.ya@gmail.com">parsa1997.ya@gmail.com</a>
+        <div class="actions">
+          <a class="btn btn-ink" href="https://t.me/ParsaYahooie">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z M9 13l9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            <span data-i18n="contact.telegram">Telegram @ParsaYahooie</span>
+          </a>
+          <p class="contact-note" data-i18n="contact.whatsapp">Also @ParsaYahooie on WhatsApp</p>
+        </div>
+        <p class="contact-search">
+          <span data-i18n="contact.search">Or search my name on</span>
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Parsa%20Yahooie">LinkedIn</a>,
+          <a href="https://x.com/search?q=Parsa%20Yahooie">X / Twitter</a>,
+          <a href="https://www.reddit.com/search/?q=Parsa%20Yahooie">Reddit</a>
+        </p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p><span data-i18n="name">Parsa Yahooie</span> · <a href="https://creativealchemist.xyz">Creative Alchemist</a> · <a href="https://salad-games.com">Salad Games</a></p>
+</footer>
+
+<dialog class="player" data-player aria-labelledby="player-title">
+  <div class="player-frame">
+    <button class="player-close" type="button" data-player-close aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="player-body" data-player-body></div>
+  </div>
+</dialog>
+
+<script src="main.js" defer></script>
+</body>
+</html>

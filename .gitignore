@@ -1,0 +1,10 @@
+# Internal / tooling (kept local, not published)
+.claude/
+.impeccable/
+PRODUCT.md
+DESIGN.md
+AssetsTODO.md
+.DS_Store
+
+# Unused source renders (the site uses the .webp copies)
+assets/img/shells/*.png
