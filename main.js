@@ -9,36 +9,27 @@ const SHELVES = [
     model: { en: "Free, with donations", fa: "رایگان، با امکان حمایت مالی" },
     games: [
       { id: "kings-gambit", title: "King's Gambit", img: "kings-gambit", status: "live", genre: "puzzle",
+        url: "https://zaloomanjahoola.itch.io/kings-gambit",
         blurb: { en: "A chess puzzle against monsters that announce every move.",
                  fa: "پازل شطرنج در برابر هیولاهایی که هر حرکتشان را از قبل اعلام می‌کنند." } },
       { id: "bullets", title: "Bullets", img: "bullets", status: "live", genre: "puzzle",
+        url: "https://zaloomanjahoola.itch.io/bullets",
         blurb: { en: "Every human is armed. The last one standing wins. A turn-based puzzle in 100 levels.",
                  fa: "همه مسلح‌اند و آخرین نفری که سرپا بماند برنده است. پازلی نوبتی در ۱۰۰ مرحله." } },
       { id: "buy-the-way", title: "Buy the Way", img: "buy-the-way", status: "live", genre: "simulation",
+        url: "https://zaloomanjahoola.itch.io/buy-the-way",
         blurb: { en: "You own the market. You sell nothing. You take 25% and decide where everyone stands in line.",
                  fa: "بازار مال شماست. چیزی نمی‌فروشید؛ ۲۵ درصد سهم می‌گیرید و تعیین می‌کنید چه کسی کجای صف بایستد." } },
       { id: "sprout", title: "Sprout & Survive", img: "sprout-and-survive", status: "demo", genre: "survival",
+        url: "https://zaloomanjahoola.itch.io/sprout-n-survive",
         blurb: { en: "A survival game with a demo you can play right in the browser.",
                  fa: "یک بازی بقا که دموی آن را می‌شود همین حالا در مرورگر بازی کرد." } },
       { id: "vengeful-god", title: "Vengeful God Strategy", img: "vengeful-god-strategy", status: "demo", genre: "strategy",
+        url: "https://zaloomanjahoola.itch.io/vengeful-god-strategy",
         blurb: { en: "Raise a kingdom, train knights, and defend your castle against relentless goblin waves and giant bosses. The free demo asks you to survive 10 waves.",
                  fa: "پادشاهی بساز، شوالیه تربیت کن و از قلعه‌ات در برابر موج‌های بی‌امان گابلین‌ها و غول‌های عظیم دفاع کن. در دموی رایگان باید ۱۰ موج دوام بیاوری." } },
       { id: "the-seal", title: "The Seal", img: "the-seal", status: "live", genre: "puzzle", alsoOn: "CrazyGames",
-        blurb: { en: "Turn the stones until every seam agrees. Every turn costs life you cannot get back.",
-                 fa: "سنگ‌ها را بچرخان تا همه‌ی درزها با هم جور شوند. هر چرخش جانی می‌گیرد که دیگر برنمی‌گردد." } },
-    ],
-  },
-  {
-    id: "crazy",
-    shellImg: "crazygames",
-    name: "CrazyGames",
-    shell: "var(--crazy)",
-    model: { en: "Free, with ads", fa: "رایگان، با تبلیغات" },
-    games: [
-      { id: "run-out-fast", title: "Run Out Fast", img: "run-out-fast", status: "live", genre: "racing",
-        blurb: { en: "A racing game, free to play with ads on CrazyGames.",
-                 fa: "یک بازی مسابقه‌ای، رایگان و با تبلیغات در CrazyGames." } },
-      { id: "the-seal-cg", video: "the-seal", title: "The Seal", img: "the-seal", status: "live", genre: "puzzle", alsoOn: "itch.io",
+        url: "https://zaloomanjahoola.itch.io/the-seal-game",
         blurb: { en: "Turn the stones until every seam agrees. Every turn costs life you cannot get back.",
                  fa: "سنگ‌ها را بچرخان تا همه‌ی درزها با هم جور شوند. هر چرخش جانی می‌گیرد که دیگر برنمی‌گردد." } },
     ],
@@ -50,29 +41,19 @@ const SHELVES = [
     shell: "var(--roblox)",
     model: { en: "In-app purchases, published with a partner publisher", fa: "پرداخت درون‌برنامه‌ای، با همکاری یک ناشر" },
     games: [
+      // Roblox games open their Roblox page instead of a video popup
       { id: "keyboard-battles", title: "Keyboard Battles", img: "keyboard-battles", status: "beta", square: true,
+        url: "https://www.roblox.com/games/128490978735077/Keyboard-Battles",
         blurb: { en: "Out in beta on Roblox with in-app purchases, released with the help of a publisher.",
                  fa: "نسخه‌ی بتا روی روبلاکس با پرداخت درون‌برنامه‌ای، منتشرشده با کمک یک ناشر." } },
       { id: "garden", title: "Don't Steal My Garden", img: "dont-steal-my-garden", status: "beta", square: true,
+        url: "https://www.roblox.com/games/76268406702414/Don-t-Steal-my-Garden",
         blurb: { en: "Out in beta on Roblox with in-app purchases, released with the help of a publisher.",
                  fa: "نسخه‌ی بتا روی روبلاکس با پرداخت درون‌برنامه‌ای، منتشرشده با کمک یک ناشر." } },
+      { id: "jump-n-kick", title: "Jump n Kick", img: "jump-n-kick", status: "live", square: true,
+        url: "https://www.roblox.com/games/94903659112583/Jump-n-Kick",
+        blurb: { en: "Playable now on Roblox.", fa: "همین حالا روی روبلاکس قابل بازی است." } },
     ],
-  },
-  {
-    id: "roblox-wip",
-    shellImg: "roblox",
-    name: "Roblox",
-    shell: "var(--roblox)",
-    model: { en: "In closed playtests, with in-app purchases", fa: "در تست بسته، با پرداخت درون‌برنامه‌ای" },
-    games: ["Fruit Heist", "Dragon's Tribute", "Ride Along", "Jump n Kick", "Clean A Pet"].map((title) => ({
-      id: title.toLowerCase().replace(/[^a-z]+/g, "-"),
-      title,
-      img: title.toLowerCase().replace(/'/g, "").replace(/[^a-z]+/g, "-"),
-      status: "playtest",
-      square: true,
-      blurb: { en: "In development for Roblox and open to playtesters only.",
-               fa: "در حال ساخت برای روبلاکس؛ فعلاً فقط برای تست‌کننده‌ها باز است." },
-    })),
   },
   {
     id: "appstore",
@@ -83,8 +64,25 @@ const SHELVES = [
     games: [
       { id: "screen-time-nanny", title: "Screen Time Nanny", img: "screen-time-nanny-icon", status: "live", genre: "app", icon: true,
         fullTitle: "Screen Time Nanny: Kids Earn",
+        url: "https://apps.apple.com/app/id6782167373",
         blurb: { en: "A gamified app for parents: chore chart, rewards and screen-time limits. Patented, with in-app purchases, made with an American business partner.",
                  fa: "اپی بازی‌گونه برای والدین: جدول کارهای خانه، پاداش و محدودیت زمان صفحه. ثبت‌اختراع‌شده، با پرداخت درون‌برنامه‌ای و ساخته‌شده با یک شریک تجاری آمریکایی." } },
+    ],
+  },
+  {
+    id: "dev",
+    shellImg: "alchemist",
+    name: { en: "In development", fa: "در حال ساخت" },
+    noStore: true,
+    shell: "#c9a14a",
+    model: { en: "Playable prototypes from the studio", fa: "نمونه‌های قابل بازی از استودیو" },
+    games: [
+      { id: "terraform-it", title: "Terraform It", img: "terraform-it", status: "playable", genre: "strategy",
+        blurb: { en: "The Earth died, and you are its Warden. Machines get life started, life does the rest, then you take every machine away. A strategy game, playable in the browser.",
+                 fa: "زمین مُرده و تو نگهبانش هستی. ماشین‌ها زندگی را راه می‌اندازند، باقی‌اش با خود زندگی است، و در آخر همه‌ی ماشین‌ها را برمی‌داری. یک بازی استراتژی که در مرورگر قابل بازی است." } },
+      { id: "dokhan", title: "Dokhan", img: "dokhan", status: "prototype", genre: "cityBuilder",
+        blurb: { en: "A city-builder in two halves. Build a city that looks successful, then hold your people together through seven waves of smoke. Only light holds it back.",
+                 fa: "شهرسازی در دو نیمه. شهری بساز که موفق به نظر برسد، بعد مردمت را در برابر هفت موج دود کنار هم نگه دار. فقط نور جلوی دود را می‌گیرد." } },
     ],
   },
 ];
@@ -94,6 +92,8 @@ const STATUS = {
   demo: { en: "Demo", fa: "دمو" },
   beta: { en: "Beta", fa: "بتا" },
   playtest: { en: "Playtest", fa: "تست بسته" },
+  prototype: { en: "Prototype", fa: "نمونه‌ی اولیه" },
+  playable: { en: "Playable", fa: "قابل بازی" },
 };
 
 const GENRE = {
@@ -102,6 +102,7 @@ const GENRE = {
   survival: { en: "Survival", fa: "بقا" },
   strategy: { en: "Strategy", fa: "استراتژی" },
   racing: { en: "Racing", fa: "مسابقه‌ای" },
+  cityBuilder: { en: "City-builder", fa: "شهرسازی" },
   app: { en: "Gamified parenting app", fa: "اپ بازی‌گونه برای والدین" },
 };
 
@@ -115,7 +116,7 @@ const UI = {
     "cta.email": "Email me", "cta.wall": "Browse the wall",
     "house.label": "Studio labels",
     "wall.title": "The wall",
-    "wall.intro": "Every game we've put on a storefront, hung where it lives. Pull one out to watch it play and read the back of the box.",
+    "wall.intro": "Every game we've put on a storefront, hung where it lives, plus the prototypes on our bench. Pull one out to watch it play, or to open its store page.",
     "boxes.title": "Big boxes",
     "boxes.intro": "The bigger projects. Two are headed for Steam, two were built to teach.",
     "wd.meta": "Story-mode RTS · Work in progress",
@@ -153,6 +154,10 @@ const UI = {
     "games": (n) => `${n} ${n === 1 ? "game" : "games"}`,
     "pull": (t) => `${t}: watch and read more`,
     "close": "Close",
+    "spec.type": "Type",
+    "openOn": (t, store) => `${t} on ${store} (opens in a new tab)`,
+    "watch": "Watch the trailer",
+    "trailer": (t) => `Watch the ${t} trailer`,
     "video.soon": "Gameplay video coming soon",
     "video.label": (t) => `${t} gameplay video`,
     "langBtn": "فارسی", "langLabel": "نمایش به فارسی",
@@ -167,7 +172,7 @@ const UI = {
     "cta.email": "ایمیل بزنید", "cta.wall": "دیدن دیوار",
     "house.label": "برندهای استودیو",
     "wall.title": "دیوار بازی‌ها",
-    "wall.intro": "هر بازی‌ای که روی یک فروشگاه منتشر کرده‌ایم، همان‌جا که زندگی می‌کند آویزان شده. یکی را بیرون بکشید تا ویدیویش را ببینید و پشت جعبه‌اش را بخوانید.",
+    "wall.intro": "هر بازی‌ای که روی یک فروشگاه منتشر کرده‌ایم، همان‌جا که زندگی می‌کند آویزان شده، به‌علاوه‌ی نمونه‌هایی که روی میز کارمان است. یکی را بیرون بکشید تا ویدیویش را ببینید یا صفحه‌اش را در فروشگاه باز کنید.",
     "boxes.title": "جعبه‌های بزرگ",
     "boxes.intro": "پروژه‌های بزرگ‌تر. دوتا در راه استیم‌اند و دوتا برای آموزش ساخته شده‌اند.",
     "wd.meta": "استراتژی بی‌درنگ داستانی · در حال ساخت",
@@ -204,6 +209,10 @@ const UI = {
     "games": (n) => `${toFa(n)} بازی`,
     "pull": (t) => `${t}: تماشا و جزئیات بیشتر`,
     "close": "بستن",
+    "spec.type": "نوع",
+    "openOn": (t, store) => `${t} در ${store} (در زبانه‌ی جدید باز می‌شود)`,
+    "watch": "تماشای تریلر",
+    "trailer": (t) => `تماشای تریلر ${t}`,
     "video.soon": "ویدیوی گیم‌پلی به‌زودی",
     "video.label": (t) => `ویدیوی گیم‌پلی ${t}`,
     "langBtn": "English", "langLabel": "Show in English",
@@ -226,11 +235,25 @@ const pick = (obj) => (obj ? obj[lang] ?? obj.en : "");
 
 const shelvesEl = document.querySelector("[data-shelves]");
 const dialog = document.querySelector("[data-player]");
-let openId = null;
+let current = null;   // what the player shows: { kind: "game" | "box", id }
+let opener = null;    // the element that opened it, to hand focus back
 
 // Videos: drop files into assets/video/ named <video id>.mp4 (optionally .webm too).
 // The video id is the game's `video` field, or its `id` when that's missing.
 const videoId = (g) => g.video || g.id;
+
+// Big boxes with a trailer. Copy comes from the UI dictionary so it follows the language.
+const BOXES = {
+  "white-demon": { title: "The White Demon", series: "Shahnameh: Blood of Siavash", img: "white-demon-title",
+                   shell: "#b8432f", meta: "wd.meta", blurb: "wd.blurb", ask: "wd.ask" },
+  "protect-the-lab": { title: "Protect The Lab", img: "protect-the-lab",
+                       shell: "#2bb8c9", meta: "ptl.meta", blurb: "ptl.blurb", ask: "ptl.ask" },
+  "school-but-lovely": { titleKey: "sbl.title", img: "metaverse-hall",
+                         shell: "#3fae5a", meta: "sbl.meta", blurb: "sbl.blurb", ask: "sbl.ask" },
+  "fiqh-of-business": { titleKey: "fiqh.title", img: "fiqh-bazaar",
+                        shell: "#c8372d", meta: "fiqh.meta", blurb: "fiqh.blurb", ask: "fiqh.ask" },
+};
+const boxTitle = (b) => (b.titleKey ? t(b.titleKey) : b.title);
 
 function el(tag, attrs = {}, children = []) {
   const node = document.createElement(tag);
@@ -245,6 +268,8 @@ function el(tag, attrs = {}, children = []) {
   return node;
 }
 
+const shelfName = (shelf) => (typeof shelf.name === "string" ? shelf.name : pick(shelf.name));
+
 function findGame(id) {
   for (const shelf of SHELVES) {
     const game = shelf.games.find((g) => g.id === id);
@@ -257,15 +282,10 @@ function renderShelves() {
   shelvesEl.textContent = "";
   for (const shelf of SHELVES) {
     const list = el("ul", { class: "carts" });
+    const name = shelfName(shelf);
     for (const g of shelf.games) {
-      const cart = el("button", {
-        class: "cart" + (openId === g.id ? " is-pulled" : ""),
-        type: "button",
-        style: `--shell:${shelf.shell};--shell-img:url("assets/img/shells/shell-${shelf.shellImg}.webp")`,
-        "aria-haspopup": "dialog",
-        "aria-label": t("pull", g.title),
-        "data-game": g.id,
-      }, [
+      const style = `--shell:${shelf.shell};--shell-img:url("assets/img/shells/shell-${shelf.shellImg}.webp")`;
+      const inner = [
         el("span", { class: "stamp stamp--" + g.status, text: pick(STATUS[g.status]), "aria-hidden": "true" }),
         el("span", { class: "cart-label" }, [
           el("img", {
@@ -274,15 +294,24 @@ function renderShelves() {
           }),
           el("span", { class: "cart-title", lang: "en", text: g.title }),
         ]),
-        el("span", { class: "cart-play", "aria-hidden": "true" }),
-      ]);
+        el("span", { class: "cart-play" + (g.url ? " cart-play--out" : ""), "aria-hidden": "true" }),
+      ];
+      // a game with a store link opens it; everything else opens the video popup
+      const cart = g.url
+        ? el("a", { class: "cart", href: g.url, target: "_blank", rel: "noopener", style,
+                    "aria-label": t("openOn", g.title, name), "data-game": g.id }, inner)
+        : el("button", {
+            class: "cart" + (current?.kind === "game" && current.id === g.id ? " is-pulled" : ""),
+            type: "button", style, "aria-haspopup": "dialog",
+            "aria-label": t("pull", g.title), "data-game": g.id,
+          }, inner);
       list.append(el("li", { class: "slot" }, cart));
     }
 
     const rail = el("div", { class: "rail" }, [
       el("span", { class: "ticket" }, [
         el("span", { class: "ticket-swatch", "aria-hidden": "true" }),
-        el("span", { class: "ticket-name", lang: "en", text: shelf.name }),
+        el("span", { class: "ticket-name", lang: typeof shelf.name === "string" ? "en" : null, text: name }),
       ]),
       el("span", { class: "rail-model", text: pick(shelf.model) }),
       el("span", { class: "rail-count", text: t("games", shelf.games.length) }),
@@ -291,30 +320,55 @@ function renderShelves() {
     shelvesEl.append(el("section", {
       class: "shelf",
       style: `--shell:${shelf.shell}`,
-      "aria-label": `${shelf.name}: ${pick(shelf.model)}`,
+      "aria-label": `${name}: ${pick(shelf.model)}`,
     }, [el("div", { class: "shelf-row" }, list), rail]));
   }
 }
 
 /* ---------- Player popup: video on top, back of the box underneath ---------- */
 
-function fillPlayer(shelf, g) {
-  const vid = videoId(g);
-  const poster = `assets/img/${g.img}.webp`;
+// Normalise a shelf game or a big box into what the player needs.
+function playerItem(kind, id) {
+  if (kind === "box") {
+    const b = BOXES[id];
+    if (!b) return null;
+    return {
+      title: boxTitle(b), latin: !b.titleKey, img: b.img, video: id, shell: b.shell, blurb: t(b.blurb),
+      rows: [["spec.type", t(b.meta)], ["spec.status", t(b.ask)]],
+    };
+  }
+  const found = findGame(id);
+  if (!found) return null;
+  const { shelf, game: g } = found;
+  const rows = [];
+  if (g.genre) rows.push(["spec.genre", pick(GENRE[g.genre])]);
+  if (!shelf.noStore) rows.push(["spec.store", shelfName(shelf), true]);
+  rows.push(["spec.model", pick(shelf.model)]);
+  rows.push(["spec.status", pick(STATUS[g.status])]);
+  if (g.alsoOn) rows.push(["spec.also", g.alsoOn, true]);
+  return {
+    title: g.fullTitle || g.title, shortTitle: g.title, latin: true, img: g.img, icon: g.icon,
+    video: videoId(g), shell: shelf.shell, blurb: pick(g.blurb), rows,
+  };
+}
 
-  const screen = el("div", { class: "player-screen" + (g.icon ? " is-icon" : "") });
+function fillPlayer(item) {
+  const poster = `assets/img/${item.img}.webp`;
+  const label = item.shortTitle || item.title;
+
+  const screen = el("div", { class: "player-screen" + (item.icon ? " is-icon" : "") });
   const video = el("video", {
     class: "player-video",
     controls: "", playsinline: "", muted: "", autoplay: "", loop: "",
     preload: "metadata", poster,
-    "aria-label": t("video.label", g.title),
+    "aria-label": t("video.label", label),
   }, [
-    el("source", { src: `assets/video/${vid}.webm`, type: "video/webm" }),
-    el("source", { src: `assets/video/${vid}.mp4`, type: "video/mp4" }),
+    el("source", { src: `assets/video/${item.video}.webm`, type: "video/webm" }),
+    el("source", { src: `assets/video/${item.video}.mp4`, type: "video/mp4" }),
   ]);
   video.muted = true;
   const soon = el("div", { class: "player-soon" }, [
-    el("img", { src: poster, alt: `${g.title} artwork`, decoding: "async" }),
+    el("img", { src: poster, alt: `${label} artwork`, decoding: "async" }),
     el("span", { class: "player-soon-tag", text: t("video.soon") }),
   ]);
   // the last <source> failing means there is no video yet: show the cover instead
@@ -322,17 +376,14 @@ function fillPlayer(shelf, g) {
   screen.append(video, soon);
 
   const spec = el("dl", { class: "spec" });
-  const row = (k, v, isLatin) => spec.append(el("dt", { text: t(k) }), el("dd", { text: v, lang: isLatin ? "en" : null }));
-  if (g.genre) row("spec.genre", pick(GENRE[g.genre]));
-  row("spec.store", shelf.name, true);
-  row("spec.model", pick(shelf.model));
-  row("spec.status", pick(STATUS[g.status]));
-  if (g.alsoOn) row("spec.also", g.alsoOn, true);
+  for (const [k, v, isLatin] of item.rows) {
+    spec.append(el("dt", { text: t(k) }), el("dd", { text: v, lang: isLatin ? "en" : null }));
+  }
 
-  const details = el("div", { class: "player-details", style: `--shell:${shelf.shell}` }, [
+  const details = el("div", { class: "player-details", style: `--shell:${item.shell}` }, [
     el("div", { class: "player-copy" }, [
-      el("h2", { id: "player-title", lang: "en", text: g.fullTitle || g.title }),
-      el("p", { text: pick(g.blurb) }),
+      el("h2", { id: "player-title", lang: item.latin ? "en" : null, text: item.title }),
+      el("p", { text: item.blurb }),
     ]),
     spec,
   ]);
@@ -343,13 +394,14 @@ function fillPlayer(shelf, g) {
   dialog.querySelector("[data-player-close]").setAttribute("aria-label", t("close"));
 }
 
-function openPlayer(id) {
-  const found = findGame(id);
-  if (!found) return;
-  openId = id;
-  shelvesEl.querySelectorAll(".cart.is-pulled").forEach((c) => c.classList.remove("is-pulled"));
-  shelvesEl.querySelector(`.cart[data-game="${id}"]`)?.classList.add("is-pulled");
-  fillPlayer(found.shelf, found.game);
+function openPlayer(kind, id, from) {
+  const item = playerItem(kind, id);
+  if (!item) return;
+  current = { kind, id };
+  opener = from || null;
+  document.querySelectorAll(".is-pulled").forEach((c) => c.classList.remove("is-pulled"));
+  if (kind === "game") from?.classList.add("is-pulled");
+  fillPlayer(item);
   if (!dialog.open) dialog.showModal();
   document.documentElement.classList.add("has-player");
 }
@@ -361,18 +413,25 @@ function stopVideo() {
 
 dialog.addEventListener("close", () => {
   stopVideo();
-  const btn = openId && shelvesEl.querySelector(`.cart[data-game="${openId}"]`);
-  openId = null;
+  // the shelves may have re-rendered (language switch) since opening, so look the cart up again
+  const back = current?.kind === "game"
+    ? shelvesEl.querySelector(`.cart[data-game="${current.id}"]`)
+    : opener;
+  current = null;
+  opener = null;
   document.documentElement.classList.remove("has-player");
-  if (btn) { btn.classList.remove("is-pulled"); btn.focus(); }
+  if (back) { back.classList.remove("is-pulled"); back.focus(); }
 });
 dialog.querySelector("[data-player-close]").addEventListener("click", () => dialog.close());
 // click on the dimmed backdrop closes
 dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
 
 shelvesEl.addEventListener("click", (e) => {
-  const btn = e.target.closest(".cart");
-  if (btn) openPlayer(btn.dataset.game);
+  const btn = e.target.closest("button.cart");
+  if (btn) openPlayer("game", btn.dataset.game, btn);
+});
+document.querySelectorAll("[data-box]").forEach((btn) => {
+  btn.addEventListener("click", () => openPlayer("box", btn.dataset.box, btn));
 });
 
 /* ---------- Language ---------- */
@@ -399,7 +458,10 @@ function applyLang(next, persist) {
   toggle.lang = lang === "fa" ? "en" : "fa";
 
   renderShelves();
-  if (openId && dialog.open) { const f = findGame(openId); fillPlayer(f.shelf, f.game); }
+  document.querySelectorAll("[data-box]").forEach((btn) => {
+    btn.setAttribute("aria-label", t("trailer", boxTitle(BOXES[btn.dataset.box])));
+  });
+  if (current && dialog.open) fillPlayer(playerItem(current.kind, current.id));
   if (persist) {
     try { localStorage.setItem("lang", lang); } catch (_) { /* private mode */ }
     const url = new URL(location.href);
