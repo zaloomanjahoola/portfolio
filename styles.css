@@ -881,3 +881,11 @@ a.cart { text-decoration: none; }
 }
 :lang(fa) .box-watch-tag { text-transform: none; letter-spacing: 0; font-weight: 700; }
 @media (max-width: 720px) { .box-watch { --w: calc(var(--m) * 7); } }
+
+/* ---------- Play now (games playable on the web) ---------- */
+
+.btn-paper { background: var(--paper); color: var(--ink); box-shadow: 0 6px 12px -6px rgba(0, 0, 0, .55); }
+.btn-paper:hover { transform: translateY(-2px); box-shadow: 0 10px 16px -8px rgba(0, 0, 0, .6); }
+.btn-paper:focus-visible, .player-play:focus-visible { outline: 3px solid var(--saffron); outline-offset: 3px; }
+.box-actions { display: flex; flex-wrap: wrap; align-items: center; gap: calc(var(--m) * .6); }
+.player-play { margin-top: calc(var(--m) * .25); }

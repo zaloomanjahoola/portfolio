@@ -157,6 +157,8 @@ const UI = {
     "spec.type": "Type",
     "openOn": (t, store) => `${t} on ${store} (opens in a new tab)`,
     "watch": "Watch the trailer",
+    "play": "Play now",
+    "play.label": "Play Muhtasib now (opens in a new tab)",
     "trailer": (t) => `Watch the ${t} trailer`,
     "video.soon": "Gameplay video coming soon",
     "video.label": (t) => `${t} gameplay video`,
@@ -212,6 +214,8 @@ const UI = {
     "spec.type": "نوع",
     "openOn": (t, store) => `${t} در ${store} (در زبانه‌ی جدید باز می‌شود)`,
     "watch": "تماشای تریلر",
+    "play": "همین حالا بازی کنید",
+    "play.label": "همین حالا محتسب را بازی کنید (در زبانه‌ی جدید باز می‌شود)",
     "trailer": (t) => `تماشای تریلر ${t}`,
     "video.soon": "ویدیوی گیم‌پلی به‌زودی",
     "video.label": (t) => `ویدیوی گیم‌پلی ${t}`,
@@ -251,7 +255,8 @@ const BOXES = {
   "school-but-lovely": { titleKey: "sbl.title", img: "metaverse-hall",
                          shell: "#3fae5a", meta: "sbl.meta", blurb: "sbl.blurb", ask: "sbl.ask" },
   "fiqh-of-business": { titleKey: "fiqh.title", img: "fiqh-bazaar",
-                        shell: "#c8372d", meta: "fiqh.meta", blurb: "fiqh.blurb", ask: "fiqh.ask" },
+                        shell: "#c8372d", meta: "fiqh.meta", blurb: "fiqh.blurb", ask: "fiqh.ask",
+                        play: "https://creative-alchemist-studio.github.io/Muhtasib/", playLabel: "play.label" },
 };
 const boxTitle = (b) => (b.titleKey ? t(b.titleKey) : b.title);
 
@@ -335,6 +340,7 @@ function playerItem(kind, id) {
     return {
       title: boxTitle(b), latin: !b.titleKey, img: b.img, video: id, shell: b.shell, blurb: t(b.blurb),
       rows: [["spec.type", t(b.meta)], ["spec.status", t(b.ask)]],
+      play: b.play, playLabel: b.playLabel && t(b.playLabel),
     };
   }
   const found = findGame(id);
@@ -384,6 +390,10 @@ function fillPlayer(item) {
     el("div", { class: "player-copy" }, [
       el("h2", { id: "player-title", lang: item.latin ? "en" : null, text: item.title }),
       el("p", { text: item.blurb }),
+      item.play && el("a", { class: "btn btn-ink player-play", href: item.play, target: "_blank", rel: "noopener",
+                             "aria-label": item.playLabel }, [
+        el("span", { text: t("play") }),
+      ]),
     ]),
     spec,
   ]);
