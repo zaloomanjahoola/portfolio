@@ -10,7 +10,7 @@ Until a file exists, the popup shows the game's cover art with a "Gameplay video
 | Terraform It | `terraform-it.mp4` ✓ |
 | Dokhan | `dokhan.mp4` ✓ |
 | School but lovely / The Virtual School (big box) | `school-but-lovely.mp4` ✓ |
-| Fiqh of business / Muhtasib (big box) | `fiqh-of-business.mp4` ✓ |
+| Muhtasib (big box) | `fiqh-of-business.mp4` ✓ |
 
 itch.io, Roblox and App Store games don't use videos: their cartridges open the store page (the `url` field in `main.js`).
 
